@@ -142,23 +142,46 @@ function Navbar({ t, lang, setLang, onContactPage, active }) {
   );
 }
 
-/* A showcase video: tap for full screen with sound, or download it */
+/* A showcase video card: tap to open it full screen, where the Download button appears */
 function ShowcaseVideo({ src, label }) {
-  const ref = useRef(null);
-  const openFull = () => {
-    const v = ref.current;
-    if (!v) return;
-    v.muted = false;
-    v.controls = true;
-    const request = v.requestFullscreen || v.webkitRequestFullscreen;
-    if (request) request.call(v);
-    else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen();
-    v.play().catch(() => {});
-  };
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    if (!open) return undefined;
+    document.body.style.overflow = 'hidden';
+    const onKey = (e) => {
+      if (e.key === 'Escape') setOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => {
+      document.body.style.overflow = '';
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [open]);
+
   return (
     <div className="hm-video-item">
-      <video ref={ref} src={src} autoPlay muted loop playsInline preload="metadata" aria-label={label} onClick={openFull} />
-      <a className="hm-video-dl" href={src} download>Download</a>
+      <video
+        src={src}
+        autoPlay
+        muted
+        loop
+        playsInline
+        preload="metadata"
+        aria-label={label}
+        onClick={() => setOpen(true)}
+      />
+      {open && (
+        <div className="hm-video-full" role="dialog" aria-modal="true" aria-label={label} onClick={() => setOpen(false)}>
+          <div className="hm-video-full-box" onClick={(e) => e.stopPropagation()}>
+            <video src={src} controls autoPlay playsInline />
+            <div className="hm-video-full-bar">
+              <a href={src} download className="hm-video-dl">Download</a>
+              <button type="button" className="hm-video-close" onClick={() => setOpen(false)}>Close</button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
