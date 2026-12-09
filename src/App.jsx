@@ -289,6 +289,20 @@ export default function App() {
           <a href={WA_LINK} target="_blank" rel="noreferrer" className="btn btn-neon">{t.homePage.growBtn}</a>
         </Reveal>
       </section>
+      {/* Live video showcase */}
+      <section className="hm-videos">
+        <Reveal className="section-head">
+          <h2>Watch Our Work</h2>
+          <p>Digital displays, branding and video in action.</p>
+        </Reveal>
+        <div className="hm-video-grid">
+          <video src="videos/01.mp4" autoPlay muted loop playsInline preload="metadata" aria-label="NIK'S DIGITAL video 1" />
+          <video src="videos/02.mp4" autoPlay muted loop playsInline preload="metadata" aria-label="NIK'S DIGITAL video 2" />
+          <video src="videos/03.mp4" autoPlay muted loop playsInline preload="metadata" aria-label="NIK'S DIGITAL video 3" />
+          <video src="videos/04.mp4" autoPlay muted loop playsInline preload="metadata" aria-label="NIK'S DIGITAL video 4" />
+          <video src="videos/05.mp4" autoPlay muted loop playsInline preload="metadata" aria-label="NIK'S DIGITAL video 5" />
+        </div>
+      </section>
       {/* Brand strength */}
       <section className="brand">
         <Reveal className="section-head">
