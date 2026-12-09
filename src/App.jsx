@@ -270,6 +270,20 @@ export default function App() {
         </div>
       </section>
 
+      {/* Live video showcase */}
+      <section className="hm-videos">
+        <Reveal className="section-head">
+          <h2>Watch Our Work</h2>
+          <p>Digital displays, branding and video in action.</p>
+        </Reveal>
+        <div className="hm-video-grid">
+          <ShowcaseVideo src="videos/01.mp4" label="NIK'S DIGITAL video 1" />
+          <ShowcaseVideo src="videos/02.mp4" label="NIK'S DIGITAL video 2" />
+          <ShowcaseVideo src="videos/03.mp4" label="NIK'S DIGITAL video 3" />
+          <ShowcaseVideo src="videos/04.mp4" label="NIK'S DIGITAL video 4" />
+          <ShowcaseVideo src="videos/05.mp4" label="NIK'S DIGITAL video 5" />
+        </div>
+      </section>
       {/* Products */}
       <section className="hm-products">
         <Reveal className="section-head">
@@ -308,20 +322,6 @@ export default function App() {
           <p>{t.homePage.growText}</p>
           <a href={WA_LINK} target="_blank" rel="noreferrer" className="btn btn-neon">{t.homePage.growBtn}</a>
         </Reveal>
-      </section>
-      {/* Live video showcase */}
-      <section className="hm-videos">
-        <Reveal className="section-head">
-          <h2>Watch Our Work</h2>
-          <p>Digital displays, branding and video in action.</p>
-        </Reveal>
-        <div className="hm-video-grid">
-          <ShowcaseVideo src="videos/01.mp4" label="NIK'S DIGITAL video 1" />
-          <ShowcaseVideo src="videos/02.mp4" label="NIK'S DIGITAL video 2" />
-          <ShowcaseVideo src="videos/03.mp4" label="NIK'S DIGITAL video 3" />
-          <ShowcaseVideo src="videos/04.mp4" label="NIK'S DIGITAL video 4" />
-          <ShowcaseVideo src="videos/05.mp4" label="NIK'S DIGITAL video 5" />
-        </div>
       </section>
       {/* Brand strength */}
       <section className="brand">
