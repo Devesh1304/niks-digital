@@ -142,6 +142,26 @@ function Navbar({ t, lang, setLang, onContactPage, active }) {
   );
 }
 
+/* A showcase video: tap for full screen with sound, or download it */
+function ShowcaseVideo({ src, label }) {
+  const ref = useRef(null);
+  const openFull = () => {
+    const v = ref.current;
+    if (!v) return;
+    v.muted = false;
+    v.controls = true;
+    const request = v.requestFullscreen || v.webkitRequestFullscreen;
+    if (request) request.call(v);
+    else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen();
+    v.play().catch(() => {});
+  };
+  return (
+    <div className="hm-video-item">
+      <video ref={ref} src={src} autoPlay muted loop playsInline preload="metadata" aria-label={label} onClick={openFull} />
+      <a className="hm-video-dl" href={src} download>Download</a>
+    </div>
+  );
+}
 export default function App() {
   const [lang, setLang] = useState(() => {
     try { return localStorage.getItem('nd-lang') || 'en'; } catch { return 'en'; }
@@ -296,11 +316,11 @@ export default function App() {
           <p>Digital displays, branding and video in action.</p>
         </Reveal>
         <div className="hm-video-grid">
-          <video src="videos/01.mp4" autoPlay muted loop playsInline preload="metadata" aria-label="NIK'S DIGITAL video 1" />
-          <video src="videos/02.mp4" autoPlay muted loop playsInline preload="metadata" aria-label="NIK'S DIGITAL video 2" />
-          <video src="videos/03.mp4" autoPlay muted loop playsInline preload="metadata" aria-label="NIK'S DIGITAL video 3" />
-          <video src="videos/04.mp4" autoPlay muted loop playsInline preload="metadata" aria-label="NIK'S DIGITAL video 4" />
-          <video src="videos/05.mp4" autoPlay muted loop playsInline preload="metadata" aria-label="NIK'S DIGITAL video 5" />
+          <ShowcaseVideo src="videos/01.mp4" label="NIK'S DIGITAL video 1" />
+          <ShowcaseVideo src="videos/02.mp4" label="NIK'S DIGITAL video 2" />
+          <ShowcaseVideo src="videos/03.mp4" label="NIK'S DIGITAL video 3" />
+          <ShowcaseVideo src="videos/04.mp4" label="NIK'S DIGITAL video 4" />
+          <ShowcaseVideo src="videos/05.mp4" label="NIK'S DIGITAL video 5" />
         </div>
       </section>
       {/* Brand strength */}

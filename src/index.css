@@ -1332,3 +1332,21 @@ h1, h2, h3, h4 { font-weight: 700; line-height: 1.2; }
 }
 @media (max-width: 860px) { .hm-video-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .hm-video-grid { grid-template-columns: 1fr; } }
+
+/* Showcase video items: full screen on tap, plus download */
+.hm-video-item { display: flex; flex-direction: column; }
+.hm-video-item video { cursor: pointer; }
+.hm-video-dl {
+  margin-top: 12px;
+  text-align: center;
+  padding: 10px 16px;
+  border-radius: 50px;
+  border: 1px solid var(--blue-neon);
+  color: var(--blue-neon);
+  text-decoration: none;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+.hm-video-dl:hover { background: var(--blue-neon); color: var(--bg); }
