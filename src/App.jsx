@@ -270,23 +270,28 @@ export default function App() {
 
           <div className="stats-strip">
             <div className="stat">
+              <strong><CountUp target={150} suffix="+" loop /></strong>
+              <span>{t.statProjects}</span>
+              <span className="stat-bar" />
+            </div>
+            <div className="stat">
               <strong><CountUp target={50} suffix="+" loop /></strong>
+              <span>{t.statClients}</span>
+              <span className="stat-bar" />
+            </div>
+            <div className="stat">
+              <strong><CountUp target={2} suffix="+" /></strong>
+              <span>{t.statYears}</span>
+              <span className="stat-bar" />
+            </div>
+            <div className="stat">
+              <strong><CountUp target={25} suffix="+" loop /></strong>
               <span>{t.statCities}</span>
               <span className="stat-bar" />
             </div>
             <div className="stat">
-              <strong><CountUp target={50} suffix="+" loop /></strong>
-              <span>{t.statServices}</span>
-              <span className="stat-bar" />
-            </div>
-            <div className="stat">
-              <strong><CountUp target={24} suffix="×7" /></strong>
-              <span>{t.statDisplay}</span>
-              <span className="stat-bar" />
-            </div>
-            <div className="stat">
               <strong><CountUp target={100} suffix="%" /></strong>
-              <span>{t.statCampaigns}</span>
+              <span>{t.statSatisfaction}</span>
               <span className="stat-bar" />
             </div>
           </div>
