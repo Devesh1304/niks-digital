@@ -17,7 +17,7 @@ export default function ProductsPage({ t }) {
           <h1>{p.title}</h1>
           <p>{p.sub}</p>
           <div className="cp-action-row" style={{ marginTop: 30 }}>
-            <a href={WA_LINK} target="_blank" rel="noreferrer" className="btn btn-neon">{p.quoteBtn}</a>
+            <a href="./#product-quote" className="btn btn-neon">{p.quoteBtn}</a>
             <a href="./#/contact" className="btn btn-solid">{t.contact}</a>
           </div>
         </Reveal>
@@ -53,7 +53,7 @@ export default function ProductsPage({ t }) {
               </div>
 
               <div className="cp-action-row pd-actions">
-                <a href={WA_LINK} target="_blank" rel="noreferrer" className="btn btn-neon">{p.quoteBtn}</a>
+                <a href="./#product-quote" className="btn btn-neon">{p.quoteBtn}</a>
                 <a href="./#/contact" className="btn btn-solid">{p.specsBtn}</a>
               </div>
             </div>
@@ -101,7 +101,7 @@ export default function ProductsPage({ t }) {
           <h2>{p.ctaTitle}</h2>
           <p>{p.ctaText}</p>
           <div className="cp-action-row">
-            <a href={WA_LINK} target="_blank" rel="noreferrer" className="btn btn-neon">{p.quoteBtn}</a>
+            <a href="./#product-quote" className="btn btn-neon">{p.quoteBtn}</a>
             <a href="./#/contact" className="btn btn-solid">{t.contact}</a>
           </div>
         </Reveal>

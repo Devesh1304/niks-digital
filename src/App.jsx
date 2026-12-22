@@ -192,6 +192,9 @@ const SERVICE_OPTIONS = ['DIGITAL ADVERTISING', 'PROFESSIONAL BRANDING', 'VIDEO 
 const CONSULTING_FORM_URL = 'https://crm.247marketing.in/api/v1/forms/c85da25c-9e4e-4504-9784-64945f80cb63/submit';
 const BUSINESS_TYPE_OPTIONS = ['SHOP', 'SHOWROOM', 'CLINIC', 'HOSPITAL', 'CLASSES', 'SCHOOL', 'COMPANY', 'ORGANIZATION', 'REAL ESTATE', 'FACTORY'];
 
+const PRODUCT_FORM_URL = 'https://crm.247marketing.in/api/v1/forms/0b254195-1c2e-4afe-954c-dd3dbf4a0835/submit';
+const PRODUCT_OPTIONS = ['A SHAPE DIGITAL STANDEE', 'I SHAPE DIGITAL STANDEE', 'L SHAPE DIGITAL STANDEE', 'WALL MOUNT DIGITAL STANDEE', 'POLE MOUNT DIGITAL STANDEE'];
+
 function InquiryForm({ t, url, fieldName, options, legend }) {
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
@@ -595,6 +598,25 @@ export default function App() {
               fieldName="service"
               options={BUSINESS_TYPE_OPTIONS}
               legend={t.consultLegend || 'Which best describes your business?'}
+            />
+          </Reveal>
+        </div>
+      </section>
+
+      {/* Product Quote */}
+      <section className="contact" id="product-quote">
+        <Reveal className="section-head">
+          <h2>{t.productQuoteTitle || 'Get a Product Quote'}</h2>
+          <p>{t.productQuoteSub || 'Pick the digital standee you are interested in and we will send you pricing.'}</p>
+        </Reveal>
+        <div className="consult-wrap">
+          <Reveal>
+            <InquiryForm
+              t={t}
+              url={PRODUCT_FORM_URL}
+              fieldName="select_product"
+              options={PRODUCT_OPTIONS}
+              legend={t.productQuoteLegend || 'Which product do you want?'}
             />
           </Reveal>
         </div>
