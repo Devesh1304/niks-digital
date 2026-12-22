@@ -29,6 +29,7 @@ export const translations = {
       ['Video Production', 'We turn your ideas into visual stories.'],
       ['Social Media Management', 'Smart strategies for online growth on Instagram, Facebook, YouTube and LinkedIn.'],
       ['AI Solutions', 'Smart work, smart results with AI-powered tools.'],
+      ['Website & App Development', 'Modern websites and mobile apps that grow your business online.'],
       ['Digital Marketing & Growth', 'More customers, more sales with a clear growth plan.'],
     ],
     compareTitle: 'Why Do Customers Choose Your Shop?',
@@ -203,6 +204,12 @@ export const translations = {
           benefits: ['Faster output', 'Smarter decisions', 'Lower effort', 'Modern business edge'],
         },
         {
+          title: 'Website & App Development',
+          desc: 'Modern, fast websites and mobile apps built around your brand — so your customers can find you, trust you and act online.',
+          solutions: ['Business websites', 'E-commerce stores', 'Android and iOS apps', 'Hosting, SEO and maintenance'],
+          benefits: ['Professional online presence', 'More leads and sales', 'Smooth mobile experience', 'Future-ready platform'],
+        },
+        {
           title: 'Digital Marketing & Growth',
           desc: 'A clear growth plan that brings more customers and more sales, tracked and improved as your business grows.',
           solutions: ['Growth strategy', 'Lead generation campaigns', 'Google and social campaigns', 'Performance review'],
@@ -313,6 +320,7 @@ export const translations = {
       ['વિડીયો પ્રોડક્શન', 'તમારા વિચારોને દૃશ્ય રૂપ આપીએ.'],
       ['સોશિયલ મીડિયા મેનેજમેન્ટ', 'ઓનલાઈન વૃદ્ધિ માટે શ્રેષ્ઠ વ્યૂહરચના.'],
       ['AI સોલ્યુશન્સ', 'સ્માર્ટ કામ, સ્માર્ટ વિકાસ.'],
+      ['વેબસાઇટ અને એપ ડેવલપમેન્ટ', 'આધુનિક વેબસાઇટ અને મોબાઇલ એપ, તમારા વ્યવસાયને ઓનલાઇન વધારે.'],
       ['ડિજિટલ માર્કેટિંગ અને ગ્રોથ', 'વધુ ગ્રાહકો, વધુ વેચાણ.'],
     ],
     compareTitle: 'શા માટે ગ્રાહક તમારી દુકાન પસંદ કરે છે?',
@@ -485,6 +493,12 @@ export const translations = {
           desc: 'AI આધારિત સાધનો સાથે સ્માર્ટ કામ અને સ્માર્ટ પરિણામ, જે કન્ટેન્ટ બનાવવાને ઝડપી અને માર્કેટિંગને વધુ અસરકારક બનાવે.',
           solutions: ['AI આધારિત કન્ટેન્ટ નિર્માણ', 'સ્માર્ટ માર્કેટિંગ સાધનો', 'વર્કફ્લો ઓટોમેશન', 'ડિજિટલ કાર્યક્ષમતા સપોર્ટ'],
           benefits: ['ઝડપી કામ', 'સ્માર્ટ નિર્ણયો', 'ઓછો પ્રયાસ', 'આધુનિક બિઝનેસ ધાર'],
+        },
+        {
+          title: 'વેબસાઇટ અને એપ ડેવલપમેન્ટ',
+          desc: 'તમારી બ્રાન્ડને અનુરૂપ આધુનિક, ઝડપી વેબસાઇટ અને મોબાઇલ એપ, જેથી ગ્રાહકો તમને શોધી શકે, વિશ્વાસ કરી શકે અને ઓનલાઇન જોડાઈ શકે.',
+          solutions: ['બિઝનેસ વેબસાઇટ', 'E-commerce સ્ટોર', 'Android અને iOS એપ', 'હોસ્ટિંગ, SEO અને જાળવણી'],
+          benefits: ['પ્રોફેશનલ ઓનલાઇન હાજરી', 'વધુ લીડ અને વેચાણ', 'મોબાઇલ પર સરળ અનુભવ', 'ભવિષ્ય માટે તૈયાર પ્લેટફોર્મ'],
         },
         {
           title: 'ડિજિટલ માર્કેટિંગ અને ગ્રોથ',
