@@ -16,7 +16,7 @@ export default function ServicesPage({ t }) {
           <h1>{s.title}</h1>
           <p>{s.sub}</p>
           <div className="cp-action-row" style={{ marginTop: 30 }}>
-            <a href={WA_LINK} target="_blank" rel="noreferrer" className="btn btn-neon">{t.heroCta2}</a>
+            <a href="./#contact" className="btn btn-neon">{t.heroCta2}</a>
             <button
               type="button"
               className="btn btn-solid"
@@ -102,7 +102,7 @@ export default function ServicesPage({ t }) {
           <h2>{s.ctaTitle}</h2>
           <p>{s.ctaText}</p>
           <div className="cp-action-row">
-            <a href={WA_LINK} target="_blank" rel="noreferrer" className="btn btn-neon">{t.heroCta2}</a>
+            <a href="./#contact" className="btn btn-neon">{t.heroCta2}</a>
             <a href="./#/contact" className="btn btn-solid">{t.contact}</a>
           </div>
         </Reveal>

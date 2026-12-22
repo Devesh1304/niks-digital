@@ -15,7 +15,7 @@ export default function AboutPage({ t }) {
           <h1>{a.title}</h1>
           <p>{a.sub}</p>
           <div className="cp-action-row" style={{ marginTop: 30 }}>
-            <a href={WA_LINK} target="_blank" rel="noreferrer" className="btn btn-neon">{a.ctaConsult}</a>
+            <a href="./#contact" className="btn btn-neon">{a.ctaConsult}</a>
             <a href="./#/contact" className="btn btn-solid">{a.ctaContact}</a>
           </div>
         </Reveal>
@@ -99,7 +99,7 @@ export default function AboutPage({ t }) {
           <h2>{a.ctaTitle}</h2>
           <p>{a.ctaText}</p>
           <div className="cp-action-row">
-            <a href={WA_LINK} target="_blank" rel="noreferrer" className="btn btn-neon">{a.ctaConsult}</a>
+            <a href="./#contact" className="btn btn-neon">{a.ctaConsult}</a>
             <a href="./#/contact" className="btn btn-solid">{a.ctaContact}</a>
           </div>
         </Reveal>

@@ -335,7 +335,7 @@ export default function App() {
             <p className="hero-sub">{t.heroSub}</p>
             <div className="hero-cta">
               <a href="#services" className="btn btn-neon">{t.heroCta}</a>
-              <a href={WA_LINK} target="_blank" rel="noreferrer" className="btn btn-solid">{t.heroCta2}</a>
+              <a href="#contact" className="btn btn-solid">{t.heroCta2}</a>
             </div>
           </Reveal>
 
@@ -572,7 +572,7 @@ export default function App() {
           <h2>{t.homePage.ctaTitle}</h2>
           <p>{t.homePage.ctaText}</p>
           <div className="cp-action-row">
-            <a href={WA_LINK} target="_blank" rel="noreferrer" className="btn btn-neon">{t.homePage.ctaBtn}</a>
+            <a href="#contact" className="btn btn-neon">{t.homePage.ctaBtn}</a>
             <a href="#/contact" className="btn btn-solid">{t.contact}</a>
           </div>
         </Reveal>
