@@ -584,7 +584,8 @@ h1, h2, h3, h4 { font-weight: 700; line-height: 1.2; }
   box-shadow: 0 0 10px rgba(0, 198, 255, 0.2);
 }
 
-.info-block a { color: var(--white); font-size: 1.3rem; font-weight: 600; text-decoration: none; }
+.info-block a { display: block; margin-top: 6px; color: var(--white); font-size: 1.3rem; font-weight: 600; text-decoration: none; }
+.info-block a:first-of-type { margin-top: 0; }
 .info-block a:hover { color: var(--green-neon); }
 
 .whatsapp { align-self: flex-start; }
