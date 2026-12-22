@@ -271,11 +271,28 @@ export default function App() {
   const [route, setRoute] = useState(window.location.hash);
 
   useEffect(() => {
+    const scrollToHash = (h) => {
+      // Sub-page routes start with "#/" — reset to top of the new page
+      // Anchor targets like "#contact" — wait a tick for the home page to render, then scroll
+      if (!h || h.startsWith('#/')) {
+        window.scrollTo(0, 0);
+        return;
+      }
+      setTimeout(() => {
+        const el = document.getElementById(h.slice(1));
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        else window.scrollTo(0, 0);
+      }, 60);
+    };
+
     const onHash = () => {
-      setRoute(window.location.hash);
-      window.scrollTo(0, 0);
+      const h = window.location.hash;
+      setRoute(h);
+      scrollToHash(h);
     };
     window.addEventListener('hashchange', onHash);
+    // Handle anchor hash on initial load too (e.g. direct link to /#contact)
+    scrollToHash(window.location.hash);
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
 
