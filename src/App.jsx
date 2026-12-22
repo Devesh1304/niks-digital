@@ -185,9 +185,9 @@ function ShowcaseVideo({ src, label }) {
     </div>
   );
 }
-/* Inquiry form — posts to the 24x7 Marketing CRM endpoint for NIK'S DIGITAL */
-const CONTACT_FORM_URL = 'https://crm.247marketing.in/api/v1/forms/c85da25c-9e4e-4504-9784-64945f80cb63/submit';
-const SERVICE_OPTIONS = ['SHOP', 'SHOWROOM', 'CLINIC', 'HOSPITAL', 'CLASSES', 'SCHOOL', 'COMPANY', 'ORGANIZATION', 'REAL ESTATE', 'FACTORY'];
+/* Inquiry form — posts to the 24x7 Marketing CRM "NIK'S DIGITAL SERVICE" form */
+const CONTACT_FORM_URL = 'https://crm.247marketing.in/api/v1/forms/01bb479c-e87c-416e-908b-3c4a937a5c2f/submit';
+const SERVICE_OPTIONS = ['DIGITAL ADVERTISING', 'PROFESSIONAL BRANDING', 'VIDEO PRODUCTION', 'SOCIAL MEDIA MANAGEMENT', 'AI SOLUTION', 'WEB DEVELOPMENT'];
 
 function ContactForm({ t }) {
   const [sending, setSending] = useState(false);
@@ -201,7 +201,7 @@ function ContactForm({ t }) {
     const payload = {
       name: (fd.get('name') || '').toString().trim(),
       mobile_no: (fd.get('mobile_no') || '').toString().trim(),
-      service: fd.getAll('service'),
+      select_service: fd.getAll('select_service'),
     };
     if (!payload.name || !payload.mobile_no) {
       setError(t.formMissing || 'Please fill in name and mobile number.');
@@ -239,11 +239,11 @@ function ContactForm({ t }) {
       <input name="name" placeholder={t.formName} required />
       <input name="mobile_no" type="tel" placeholder={t.formPhone} required />
       <fieldset className="cf-services">
-        <legend>{t.formServiceLegend || 'Which best describes you?'}</legend>
+        <legend>{t.formServiceLegend || 'Which service do you need?'}</legend>
         <div className="cf-service-grid">
           {SERVICE_OPTIONS.map((s) => (
             <label key={s} className="cf-service-opt">
-              <input type="checkbox" name="service" value={s} /> <span>{s}</span>
+              <input type="checkbox" name="select_service" value={s} /> <span>{s}</span>
             </label>
           ))}
         </div>
