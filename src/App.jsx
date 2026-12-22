@@ -273,16 +273,24 @@ export default function App() {
   useEffect(() => {
     const scrollToHash = (h) => {
       // Sub-page routes start with "#/" — reset to top of the new page
-      // Anchor targets like "#contact" — wait a tick for the home page to render, then scroll
       if (!h || h.startsWith('#/')) {
         window.scrollTo(0, 0);
         return;
       }
-      setTimeout(() => {
-        const el = document.getElementById(h.slice(1));
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        else window.scrollTo(0, 0);
-      }, 60);
+      // Anchor targets like "#contact" — retry across frames until React paints the section
+      const id = h.slice(1);
+      let tries = 30;
+      const tryScroll = () => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else if (tries-- > 0) {
+          requestAnimationFrame(tryScroll);
+        } else {
+          window.scrollTo(0, 0);
+        }
+      };
+      requestAnimationFrame(tryScroll);
     };
 
     const onHash = () => {
@@ -291,7 +299,6 @@ export default function App() {
       scrollToHash(h);
     };
     window.addEventListener('hashchange', onHash);
-    // Handle anchor hash on initial load too (e.g. direct link to /#contact)
     scrollToHash(window.location.hash);
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
