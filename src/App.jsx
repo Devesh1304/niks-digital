@@ -185,6 +185,77 @@ function ShowcaseVideo({ src, label }) {
     </div>
   );
 }
+/* Inquiry form — posts to the 24x7 Marketing CRM endpoint for NIK'S DIGITAL */
+const CONTACT_FORM_URL = 'https://crm.247marketing.in/api/v1/forms/c85da25c-9e4e-4504-9784-64945f80cb63/submit';
+const SERVICE_OPTIONS = ['SHOP', 'SHOWROOM', 'CLINIC', 'HOSPITAL', 'CLASSES', 'SCHOOL', 'COMPANY', 'ORGANIZATION', 'REAL ESTATE', 'FACTORY'];
+
+function ContactForm({ t }) {
+  const [sending, setSending] = useState(false);
+  const [done, setDone] = useState(false);
+  const [error, setError] = useState('');
+
+  const onSubmit = async (e) => {
+    e.preventDefault();
+    const form = e.currentTarget;
+    const fd = new FormData(form);
+    const payload = {
+      name: (fd.get('name') || '').toString().trim(),
+      mobile_no: (fd.get('mobile_no') || '').toString().trim(),
+      service: fd.getAll('service'),
+    };
+    if (!payload.name || !payload.mobile_no) {
+      setError(t.formMissing || 'Please fill in name and mobile number.');
+      return;
+    }
+    setError('');
+    setSending(true);
+    try {
+      const res = await fetch(CONTACT_FORM_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': '*/*' },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error('status ' + res.status);
+      setDone(true);
+      form.reset();
+    } catch (err) {
+      setError(t.formError || 'Could not send. Please try again or contact us on WhatsApp.');
+    } finally {
+      setSending(false);
+    }
+  };
+
+  if (done) {
+    return (
+      <div className="contact-form cf-thanks">
+        <h3>{t.formThanksTitle || 'Thank you!'}</h3>
+        <p>{t.formThanksText || "We've received your enquiry. Our team will call you as soon as possible."}</p>
+      </div>
+    );
+  }
+
+  return (
+    <form className="contact-form" onSubmit={onSubmit}>
+      <input name="name" placeholder={t.formName} required />
+      <input name="mobile_no" type="tel" placeholder={t.formPhone} required />
+      <fieldset className="cf-services">
+        <legend>{t.formServiceLegend || 'Which best describes you?'}</legend>
+        <div className="cf-service-grid">
+          {SERVICE_OPTIONS.map((s) => (
+            <label key={s} className="cf-service-opt">
+              <input type="checkbox" name="service" value={s} /> <span>{s}</span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+      {error && <p className="cf-error">{error}</p>}
+      <button type="submit" className="btn btn-neon" disabled={sending}>
+        {sending ? (t.formSending || 'Sending…') : t.formSend}
+      </button>
+    </form>
+  );
+}
+
 export default function App() {
   const [lang, setLang] = useState(() => {
     try { return localStorage.getItem('nd-lang') || 'en'; } catch { return 'en'; }
@@ -530,19 +601,7 @@ export default function App() {
           </Reveal>
 
           <Reveal>
-            <form className="contact-form" onSubmit={(e) => {
-              e.preventDefault();
-              const f = new FormData(e.currentTarget);
-              const msg = `Hi NIK'S DIGITAL! I'm ${f.get('name')} (${f.get('phone')}). Business: ${f.get('business')}. ${f.get('message')}`;
-              window.open(`https://wa.me/919979705570?text=${encodeURIComponent(msg)}`, '_blank');
-              e.currentTarget.reset();
-            }}>
-              <input name="name" placeholder={t.formName} required />
-              <input name="phone" type="tel" placeholder={t.formPhone} required />
-              <input name="business" placeholder={t.formBusiness} />
-              <textarea name="message" rows="4" placeholder={t.formMsg} />
-              <button type="submit" className="btn btn-neon">{t.formSend}</button>
-            </form>
+            <ContactForm t={t} />
           </Reveal>
         </div>
       </section>
