@@ -668,6 +668,9 @@ h1, h2, h3, h4 { font-weight: 700; line-height: 1.2; }
 .cf-thanks h3 { color: var(--blue-neon); margin: 0 0 8px; }
 .cf-thanks p  { color: var(--white); margin: 0; }
 
+/* Consulting section wrapper — single centred form */
+.consult-wrap { max-width: 720px; margin: 0 auto; }
+
 /* ---------- Footer ---------- */
 .footer {
   padding: 60px 6% 40px;

@@ -185,11 +185,14 @@ function ShowcaseVideo({ src, label }) {
     </div>
   );
 }
-/* Inquiry form — posts to the 24x7 Marketing CRM "NIK'S DIGITAL SERVICE" form */
+/* Inquiry forms — post to 24x7 Marketing CRM endpoints */
 const CONTACT_FORM_URL = 'https://crm.247marketing.in/api/v1/forms/01bb479c-e87c-416e-908b-3c4a937a5c2f/submit';
 const SERVICE_OPTIONS = ['DIGITAL ADVERTISING', 'PROFESSIONAL BRANDING', 'VIDEO PRODUCTION', 'SOCIAL MEDIA MANAGEMENT', 'AI SOLUTION', 'WEB DEVELOPMENT'];
 
-function ContactForm({ t }) {
+const CONSULTING_FORM_URL = 'https://crm.247marketing.in/api/v1/forms/c85da25c-9e4e-4504-9784-64945f80cb63/submit';
+const BUSINESS_TYPE_OPTIONS = ['SHOP', 'SHOWROOM', 'CLINIC', 'HOSPITAL', 'CLASSES', 'SCHOOL', 'COMPANY', 'ORGANIZATION', 'REAL ESTATE', 'FACTORY'];
+
+function InquiryForm({ t, url, fieldName, options, legend }) {
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
   const [error, setError] = useState('');
@@ -201,7 +204,7 @@ function ContactForm({ t }) {
     const payload = {
       name: (fd.get('name') || '').toString().trim(),
       mobile_no: (fd.get('mobile_no') || '').toString().trim(),
-      select_service: fd.getAll('select_service'),
+      [fieldName]: fd.getAll(fieldName),
     };
     if (!payload.name || !payload.mobile_no) {
       setError(t.formMissing || 'Please fill in name and mobile number.');
@@ -210,7 +213,7 @@ function ContactForm({ t }) {
     setError('');
     setSending(true);
     try {
-      const res = await fetch(CONTACT_FORM_URL, {
+      const res = await fetch(url, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': '*/*' },
         body: JSON.stringify(payload),
@@ -239,11 +242,11 @@ function ContactForm({ t }) {
       <input name="name" placeholder={t.formName} required />
       <input name="mobile_no" type="tel" placeholder={t.formPhone} required />
       <fieldset className="cf-services">
-        <legend>{t.formServiceLegend || 'Which service do you need?'}</legend>
+        <legend>{legend}</legend>
         <div className="cf-service-grid">
-          {SERVICE_OPTIONS.map((s) => (
+          {options.map((s) => (
             <label key={s} className="cf-service-opt">
-              <input type="checkbox" name="select_service" value={s} /> <span>{s}</span>
+              <input type="checkbox" name={fieldName} value={s} /> <span>{s}</span>
             </label>
           ))}
         </div>
@@ -335,7 +338,7 @@ export default function App() {
             <p className="hero-sub">{t.heroSub}</p>
             <div className="hero-cta">
               <a href="#services" className="btn btn-neon">{t.heroCta}</a>
-              <a href="#contact" className="btn btn-solid">{t.heroCta2}</a>
+              <a href="#consulting" className="btn btn-solid">{t.heroCta2}</a>
             </div>
           </Reveal>
 
@@ -578,7 +581,26 @@ export default function App() {
         </Reveal>
       </section>
 
-      {/* Contact */}
+      {/* Free Consultation (digital consulting, business type) */}
+      <section className="contact" id="consulting">
+        <Reveal className="section-head">
+          <h2>{t.consultTitle || 'Get a Free Consultation'}</h2>
+          <p>{t.consultSub || 'Tell us about your business and we will suggest a plan that fits.'}</p>
+        </Reveal>
+        <div className="consult-wrap">
+          <Reveal>
+            <InquiryForm
+              t={t}
+              url={CONSULTING_FORM_URL}
+              fieldName="service"
+              options={BUSINESS_TYPE_OPTIONS}
+              legend={t.consultLegend || 'Which best describes your business?'}
+            />
+          </Reveal>
+        </div>
+      </section>
+
+      {/* Service Inquiry */}
       <section className="contact" id="contact">
         <Reveal className="section-head">
           <h2>{t.contactTitle}</h2>
@@ -601,7 +623,13 @@ export default function App() {
           </Reveal>
 
           <Reveal>
-            <ContactForm t={t} />
+            <InquiryForm
+              t={t}
+              url={CONTACT_FORM_URL}
+              fieldName="select_service"
+              options={SERVICE_OPTIONS}
+              legend={t.formServiceLegend || 'Which service do you need?'}
+            />
           </Reveal>
         </div>
       </section>
