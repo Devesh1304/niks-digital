@@ -48,7 +48,25 @@ export default function ProductsPage({ t }) {
                 </div>
                 <div className="pd-panel">
                   <h4>{p.sizesLabel}</h4>
-                  <p className="pd-sizes">{p.sizesValue}</p>
+                  <table className="pd-price-table">
+                    <thead>
+                      <tr>
+                        <th>{p.sizeHeader}</th>
+                        <th>{p.mrpHeader}</th>
+                        <th>{p.offerHeader}</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {item.sizes.map((s) => (
+                        <tr key={s.size}>
+                          <td>{s.size}</td>
+                          <td className="pd-mrp">{s.mrp}</td>
+                          <td className="pd-offer">{s.offer}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                  <p className="pd-price-note">{p.priceNote}</p>
                 </div>
               </div>
 
