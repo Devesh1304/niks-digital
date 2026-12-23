@@ -9,7 +9,7 @@ import './index.css';
 
 const PHONE = '+919979705570';
 const PHONE_DISPLAY = '99797 05570';
-const WA_LINK = `https://wa.me/919979705570?text=${encodeURIComponent("Hi NIK'S DIGITAL! I'd like to discuss digital branding.")}`;
+const WA_LINK = `https://wa.me/919737667050?text=${encodeURIComponent("Hi NIK'S DIGITAL! I'd like to discuss digital branding.")}`;
 const CITIES = ['Lunawada', 'Godhra', 'Vadodara'];
 
 /* Animates a number from 0 to target once the element scrolls into view */

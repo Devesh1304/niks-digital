@@ -1,6 +1,6 @@
 import { Reveal } from './App.jsx';
 
-const WA_LINK = `https://wa.me/919979705570?text=${encodeURIComponent("Hi NIK'S DIGITAL! I'd like a free consultation.")}`;
+const WA_LINK = `https://wa.me/919737667050?text=${encodeURIComponent("Hi NIK'S DIGITAL! I'd like a free consultation.")}`;
 
 export default function AboutPage({ t }) {
   const a = t.aboutPage;
