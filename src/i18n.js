@@ -281,7 +281,7 @@ export const translations = {
           tag: 'Portable A-Frame Display',
           image: 'standee-a-type.webp',
           desc: 'A sturdy A-frame digital standee that stands on its own at shop entrances, showroom floors and event spots. Easy to move, easy to update, and designed to grab attention from every angle.',
-          features: ['USB input', 'Toughened glass', '4 GB storage (32"), 8 GB storage (43")', 'Mobile control', 'WiFi control', 'AI control', 'Software control'],
+          features: ['USB input', 'Toughened glass', '4 GB storage (32"), 8 GB storage (43")'],
           sizes: [
             { size: '32 inch', mrp: '₹35,000', offer: '₹28,000' },
             { size: '43 inch', mrp: '₹42,000', offer: '₹36,000' },
@@ -292,7 +292,7 @@ export const translations = {
           tag: 'Floor-Standing Vertical Display',
           image: 'standee-t-type.webp',
           desc: 'A tall, slim floor-standing digital standee with a professional vertical screen. Perfect for hospital lobbies, hotel receptions, corporate offices and large showrooms where you want a premium, fixed display.',
-          features: ['USB input', 'Toughened glass', '4 GB storage (32"), 8 GB storage (43")', 'Mobile control', 'WiFi control', 'AI control', 'Software control'],
+          features: ['USB input', 'Toughened glass', '4 GB storage (32"), 8 GB storage (43")'],
           sizes: [
             { size: '32 inch', mrp: '₹37,000', offer: '₹30,000' },
             { size: '43 inch', mrp: '₹51,000', offer: '₹42,000' },
@@ -584,7 +584,7 @@ export const translations = {
           tag: 'પોર્ટેબલ A-ફ્રેમ ડિસ્પ્લે',
           image: 'standee-a-type.webp',
           desc: 'મજબૂત A-ફ્રેમ ડિજિટલ સ્ટેન્ડી જે દુકાનના પ્રવેશદ્વાર, શોરૂમના ફ્લોર અને ઇવેન્ટ સ્થળે પોતે જ ઊભું રહે. ખસેડવામાં સરળ, અપડેટ કરવામાં સરળ અને દરેક ખૂણેથી ધ્યાન ખેંચવા માટે બનાવેલ.',
-          features: ['USB ઇનપુટ', 'ટફન્ડ ગ્લાસ', '4 GB સ્ટોરેજ (32"), 8 GB સ્ટોરેજ (43")', 'મોબાઇલ કંટ્રોલ', 'WiFi કંટ્રોલ', 'AI કંટ્રોલ', 'સોફ્ટવેર કંટ્રોલ'],
+          features: ['USB ઇનપુટ', 'ટફન્ડ ગ્લાસ', '4 GB સ્ટોરેજ (32"), 8 GB સ્ટોરેજ (43")'],
           sizes: [
             { size: '32 ઇંચ', mrp: '₹35,000', offer: '₹28,000' },
             { size: '43 ઇંચ', mrp: '₹42,000', offer: '₹36,000' },
@@ -595,7 +595,7 @@ export const translations = {
           tag: 'ફ્લોર-સ્ટેન્ડિંગ વર્ટિકલ ડિસ્પ્લે',
           image: 'standee-t-type.webp',
           desc: 'ઊંચું, પાતળું ફ્લોર-સ્ટેન્ડિંગ ડિજિટલ સ્ટેન્ડી જે પ્રોફેશનલ વર્ટિકલ સ્ક્રીન સાથે આવે. હોસ્પિટલ લોબી, હોટેલ રિસેપ્શન, કોર્પોરેટ ઑફિસ અને મોટા શોરૂમ માટે યોગ્ય, જ્યાં પ્રીમિયમ અને સ્થાયી ડિસ્પ્લે જોઈએ.',
-          features: ['USB ઇનપુટ', 'ટફન્ડ ગ્લાસ', '4 GB સ્ટોરેજ (32"), 8 GB સ્ટોરેજ (43")', 'મોબાઇલ કંટ્રોલ', 'WiFi કંટ્રોલ', 'AI કંટ્રોલ', 'સોફ્ટવેર કંટ્રોલ'],
+          features: ['USB ઇનપુટ', 'ટફન્ડ ગ્લાસ', '4 GB સ્ટોરેજ (32"), 8 GB સ્ટોરેજ (43")'],
           sizes: [
             { size: '32 ઇંચ', mrp: '₹37,000', offer: '₹30,000' },
             { size: '43 ઇંચ', mrp: '₹51,000', offer: '₹42,000' },
