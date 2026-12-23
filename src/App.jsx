@@ -562,7 +562,6 @@ export default function App() {
         </Reveal>
         <div className="creative-grid">
           <Reveal><img src="posters/digital-growth.jpg" alt="Transform your business digitally" loading="lazy" /></Reveal>
-          <Reveal><img src="posters/why-customers.jpg" alt="Why customers choose your shop" loading="lazy" /></Reveal>
         </div>
       </section>
 
