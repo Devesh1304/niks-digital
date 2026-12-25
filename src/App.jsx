@@ -195,6 +195,9 @@ const BUSINESS_TYPE_OPTIONS = ['SHOP', 'SHOWROOM', 'CLINIC', 'HOSPITAL', 'CLASSE
 const PRODUCT_FORM_URL = 'https://crm.247marketing.in/api/v1/forms/0b254195-1c2e-4afe-954c-dd3dbf4a0835/submit';
 const PRODUCT_OPTIONS = ['A SHAPE DIGITAL STANDEE', 'I SHAPE DIGITAL STANDEE', 'L SHAPE DIGITAL STANDEE', 'WALL MOUNT DIGITAL STANDEE', 'POLE MOUNT DIGITAL STANDEE'];
 
+const INQUIRY_FORM_URL = 'https://crm.247marketing.in/api/v1/forms/5c190782-5b6a-4a25-b333-1293275056a4/submit';
+const INQUIRY_TYPE_OPTIONS = ['DIGITAL MARKETING', 'PRODUCT', 'SERVICE', 'SOCIAL MEDIA PROMOTION', 'PHOTO SHOOT'];
+
 function InquiryForm({ t, url, fieldName, options, legend }) {
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
@@ -605,6 +608,25 @@ export default function App() {
             <a href="#/contact" className="btn btn-solid">{t.contact}</a>
           </div>
         </Reveal>
+      </section>
+
+      {/* General Inquiry — direct-link form (niksdigitaltech.com/#inquiry) */}
+      <section className="contact" id="inquiry">
+        <Reveal className="section-head">
+          <h2>{t.inquiryTitle || 'NIK\'S DIGITAL Inquiry'}</h2>
+          <p>{t.inquirySub || 'Tell us what you are looking for and our team will get back to you as soon as possible.'}</p>
+        </Reveal>
+        <div className="consult-wrap">
+          <Reveal>
+            <InquiryForm
+              t={t}
+              url={INQUIRY_FORM_URL}
+              fieldName="inquiry_type"
+              options={INQUIRY_TYPE_OPTIONS}
+              legend={t.inquiryLegend || 'What is your inquiry about?'}
+            />
+          </Reveal>
+        </div>
       </section>
 
       {/* Free Consultation (digital consulting, business type) */}
