@@ -104,6 +104,7 @@ function Navbar({ t, lang, setLang, onContactPage, active }) {
     ['products', '#/products', t.products],
     ['why', '#why', t.why],
     ['creatives', '#creatives', t.gallery],
+    ['inquiry', '#inquiry', t.enquire || 'Enquire'],
     ['contact', '#/contact', t.contact],
   ];
 
