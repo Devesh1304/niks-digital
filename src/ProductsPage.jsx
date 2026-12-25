@@ -1,7 +1,7 @@
 import { Reveal } from './App.jsx';
 
 const WA_LINK = `https://wa.me/919737667050?text=${encodeURIComponent("Hi NIK'S DIGITAL! I'd like a quote for a digital display.")}`;
-const ICONS = ['🖥️', '📺'];
+const ICONS = ['🖥️', '📺', '💡'];
 const ADV_ICONS = ['♾️', '⚡', '🌙', '🌿', '💰', '🛠️'];
 
 export default function ProductsPage({ t }) {
@@ -48,25 +48,31 @@ export default function ProductsPage({ t }) {
                 </div>
                 <div className="pd-panel">
                   <h4>{p.sizesLabel}</h4>
-                  <table className="pd-price-table">
-                    <thead>
-                      <tr>
-                        <th>{p.sizeHeader}</th>
-                        <th>{p.mrpHeader}</th>
-                        <th>{p.offerHeader}</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {item.sizes.map((s) => (
-                        <tr key={s.size}>
-                          <td>{s.size}</td>
-                          <td className="pd-mrp">{s.mrp}</td>
-                          <td className="pd-offer">{s.offer}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                  <p className="pd-price-note">{p.priceNote}</p>
+                  {item.sizes && item.sizes.length > 0 ? (
+                    <>
+                      <table className="pd-price-table">
+                        <thead>
+                          <tr>
+                            <th>{p.sizeHeader}</th>
+                            <th>{p.mrpHeader}</th>
+                            <th>{p.offerHeader}</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {item.sizes.map((s) => (
+                            <tr key={s.size}>
+                              <td>{s.size}</td>
+                              <td className="pd-mrp">{s.mrp}</td>
+                              <td className="pd-offer">{s.offer}</td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                      <p className="pd-price-note">{p.priceNote}</p>
+                    </>
+                  ) : (
+                    <p className="pd-sizes">{p.priceOnRequest || 'Price on request'}</p>
+                  )}
                 </div>
               </div>
 
