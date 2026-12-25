@@ -288,8 +288,8 @@ export const translations = {
           desc: 'A sturdy A-frame digital standee that stands on its own at shop entrances, showroom floors and event spots. Easy to move, easy to update, and designed to grab attention from every angle.',
           features: ['USB input', 'Toughened glass', '4 GB storage (32"), 8 GB storage (43")'],
           sizes: [
-            { size: '32 inch', mrp: '₹35,000', offer: '₹28,000' },
-            { size: '43 inch', mrp: '₹42,000', offer: '₹36,000' },
+            { size: '32 inch', mrp: '₹35,000', offer: '₹27,999' },
+            { size: '43 inch', mrp: '₹42,000', offer: '₹35,999' },
           ],
         },
         {
@@ -299,9 +299,9 @@ export const translations = {
           desc: 'A tall, slim floor-standing digital standee with a professional vertical screen. Perfect for hospital lobbies, hotel receptions, corporate offices and large showrooms where you want a premium, fixed display.',
           features: ['USB input', 'Toughened glass', '4 GB storage (32"), 8 GB storage (43")'],
           sizes: [
-            { size: '32 inch', mrp: '₹37,000', offer: '₹30,000' },
-            { size: '43 inch', mrp: '₹51,000', offer: '₹42,000' },
-            { size: '50 inch', mrp: '₹88,000', offer: '₹65,000' },
+            { size: '32 inch', mrp: '₹37,000', offer: '₹29,999' },
+            { size: '43 inch', mrp: '₹51,000', offer: '₹41,999' },
+            { size: '50 inch', mrp: '₹88,000', offer: '₹64,999' },
           ],
         },
         {
@@ -310,7 +310,10 @@ export const translations = {
           image: 'led-matrix-16x96.webp',
           desc: 'A bright, flexible 16×96plus LED matrix panel that can be bent, stuck or mounted on almost any surface. Show scrolling text, offers, welcome messages, animations or your logo in vivid multicolour — perfect for shop fronts, cafés, salons, counters and showrooms.',
           features: ['16 × 96plus multicolour LED matrix', 'Flexible / bendable panel', 'App connection (mobile control)', 'Music mode — reacts to sound', 'DIY mode — create your own designs', 'Clock / date display mode'],
-          sizes: [],
+          sizes: [
+            { size: 'Small (120 × 595 mm)', mrp: '₹5,500', offer: '₹4,499' },
+            { size: 'Big', mrp: '₹10,500', offer: '₹7,999' },
+          ],
         },
       ],
     },
@@ -604,8 +607,8 @@ export const translations = {
           desc: 'મજબૂત A-ફ્રેમ ડિજિટલ સ્ટેન્ડી જે દુકાનના પ્રવેશદ્વાર, શોરૂમના ફ્લોર અને ઇવેન્ટ સ્થળે પોતે જ ઊભું રહે. ખસેડવામાં સરળ, અપડેટ કરવામાં સરળ અને દરેક ખૂણેથી ધ્યાન ખેંચવા માટે બનાવેલ.',
           features: ['USB ઇનપુટ', 'ટફન્ડ ગ્લાસ', '4 GB સ્ટોરેજ (32"), 8 GB સ્ટોરેજ (43")'],
           sizes: [
-            { size: '32 ઇંચ', mrp: '₹35,000', offer: '₹28,000' },
-            { size: '43 ઇંચ', mrp: '₹42,000', offer: '₹36,000' },
+            { size: '32 ઇંચ', mrp: '₹35,000', offer: '₹27,999' },
+            { size: '43 ઇંચ', mrp: '₹42,000', offer: '₹35,999' },
           ],
         },
         {
@@ -615,9 +618,9 @@ export const translations = {
           desc: 'ઊંચું, પાતળું ફ્લોર-સ્ટેન્ડિંગ ડિજિટલ સ્ટેન્ડી જે પ્રોફેશનલ વર્ટિકલ સ્ક્રીન સાથે આવે. હોસ્પિટલ લોબી, હોટેલ રિસેપ્શન, કોર્પોરેટ ઑફિસ અને મોટા શોરૂમ માટે યોગ્ય, જ્યાં પ્રીમિયમ અને સ્થાયી ડિસ્પ્લે જોઈએ.',
           features: ['USB ઇનપુટ', 'ટફન્ડ ગ્લાસ', '4 GB સ્ટોરેજ (32"), 8 GB સ્ટોરેજ (43")'],
           sizes: [
-            { size: '32 ઇંચ', mrp: '₹37,000', offer: '₹30,000' },
-            { size: '43 ઇંચ', mrp: '₹51,000', offer: '₹42,000' },
-            { size: '50 ઇંચ', mrp: '₹88,000', offer: '₹65,000' },
+            { size: '32 ઇંચ', mrp: '₹37,000', offer: '₹29,999' },
+            { size: '43 ઇંચ', mrp: '₹51,000', offer: '₹41,999' },
+            { size: '50 ઇંચ', mrp: '₹88,000', offer: '₹64,999' },
           ],
         },
         {
@@ -626,7 +629,10 @@ export const translations = {
           image: 'led-matrix-16x96.webp',
           desc: 'તેજસ્વી, ફ્લેક્સિબલ 16×96plus LED મેટ્રિક્સ પેનલ જેને લગભગ કોઈપણ સપાટી પર વાળી, ચોંટાડી કે લગાવી શકાય. સ્ક્રોલિંગ ટેક્સ્ટ, ઑફર, વેલકમ મેસેજ, એનિમેશન કે તમારો લોગો આકર્ષક મલ્ટિકલરમાં બતાવો — દુકાન, કાફે, સલૂન, કાઉન્ટર અને શોરૂમ માટે યોગ્ય.',
           features: ['16 × 96plus મલ્ટિકલર LED મેટ્રિક્સ', 'ફ્લેક્સિબલ / વાળી શકાય તેવી પેનલ', 'એપ કનેક્શન (મોબાઇલ કંટ્રોલ)', 'મ્યુઝિક મોડ — અવાજ પ્રમાણે બદલાય', 'DIY મોડ — તમારી ડિઝાઇન બનાવો', 'ક્લોક / ડેટ ડિસ્પ્લે મોડ'],
-          sizes: [],
+          sizes: [
+            { size: 'નાની (120 × 595 mm)', mrp: '₹5,500', offer: '₹4,499' },
+            { size: 'મોટી', mrp: '₹10,500', offer: '₹7,999' },
+          ],
         },
       ],
     },
