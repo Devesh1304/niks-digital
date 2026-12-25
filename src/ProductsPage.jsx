@@ -1,7 +1,7 @@
 import { Reveal } from './App.jsx';
 
 const WA_LINK = `https://wa.me/919737667050?text=${encodeURIComponent("Hi NIK'S DIGITAL! I'd like a quote for a digital display.")}`;
-const ICONS = ['🖥️', '📺', '💡'];
+const ICONS = ['🖥️', '📺', '💡', '🎒'];
 const ADV_ICONS = ['♾️', '⚡', '🌙', '🌿', '💰', '🛠️'];
 
 export default function ProductsPage({ t }) {

@@ -315,6 +315,17 @@ export const translations = {
             { size: 'Big', mrp: '₹10,500', offer: '₹7,999' },
           ],
         },
+        {
+          title: 'Mobile Signage — Backpack Display',
+          tag: 'Battery-Operated Wearable Digital Standee',
+          image: 'mobile-signage-backpack.webp',
+          desc: 'A battery-operated, portable digital backpack display for on-the-move marketing. Walk through markets, exhibitions, road shows, weddings and events with a bright screen on your back — ideal for hyper-local branding and promotions. Also available on rent for short campaigns.',
+          features: ['LED IPS Ultra HD (1920×1080 @ 60Hz, 16.7M colours)', '300 nits brightness, 178° viewing angle', 'Battery operated — 12.7V Li-ion, 4–6 hrs backup', 'Android system, 10W + 10W sound, USB support', 'Optional Wi-Fi & CMS', 'Also available on rent'],
+          sizes: [
+            { size: '24 inch HD', mrp: '₹26,000', offer: '₹19,999' },
+            { size: '32 inch UHD', mrp: '₹35,000', offer: '₹27,999' },
+          ],
+        },
       ],
     },
   },
@@ -632,6 +643,17 @@ export const translations = {
           sizes: [
             { size: 'નાની (120 × 595 mm)', mrp: '₹5,500', offer: '₹4,499' },
             { size: 'મોટી', mrp: '₹10,500', offer: '₹7,999' },
+          ],
+        },
+        {
+          title: 'મોબાઇલ સાઇનેજ — બેકપેક ડિસ્પ્લે',
+          tag: 'બેટરી-ઓપરેટેડ વેરેબલ ડિજિટલ સ્ટેન્ડી',
+          image: 'mobile-signage-backpack.webp',
+          desc: 'ચાલતા-ફરતા માર્કેટિંગ માટે બેટરી-ઓપરેટેડ, પોર્ટેબલ ડિજિટલ બેકપેક ડિસ્પ્લે. બજાર, પ્રદર્શન, રોડ શો, લગ્ન અને ઇવેન્ટ્સમાં પીઠ પર તેજસ્વી સ્ક્રીન સાથે ફરો — હાયપર-લોકલ બ્રાન્ડિંગ અને પ્રમોશન માટે આદર્શ. ટૂંકા કેમ્પેઇન માટે ભાડે પણ મળી શકે.',
+          features: ['LED IPS અલ્ટ્રા HD (1920×1080 @ 60Hz, 16.7M કલર)', '300 નિટ્સ બ્રાઇટનેસ, 178° વ્યૂઇંગ એંગલ', 'બેટરી ઓપરેટેડ — 12.7V લિથિયમ-આયન, 4–6 કલાક બેકઅપ', 'એન્ડ્રોઇડ સિસ્ટમ, 10W + 10W સાઉન્ડ, USB સપોર્ટ', 'ઓપ્શનલ Wi-Fi અને CMS', 'ભાડે પણ ઉપલબ્ધ'],
+          sizes: [
+            { size: '24 ઇંચ HD', mrp: '₹26,000', offer: '₹19,999' },
+            { size: '32 ઇંચ UHD', mrp: '₹35,000', offer: '₹27,999' },
           ],
         },
       ],
