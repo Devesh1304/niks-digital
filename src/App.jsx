@@ -197,7 +197,7 @@ const PRODUCT_FORM_URL = 'https://crm.247marketing.in/api/v1/forms/0b254195-1c2e
 const PRODUCT_OPTIONS = ['A SHAPE DIGITAL STANDEE', 'I SHAPE DIGITAL STANDEE', 'L SHAPE DIGITAL STANDEE', 'WALL MOUNT DIGITAL STANDEE', 'POLE MOUNT DIGITAL STANDEE'];
 
 const INQUIRY_FORM_URL = 'https://crm.247marketing.in/api/v1/forms/5c190782-5b6a-4a25-b333-1293275056a4/submit';
-const INQUIRY_TYPE_OPTIONS = ['DIGITAL MARKETING', 'PRODUCT', 'SERVICE', 'SOCIAL MEDIA PROMOTION', 'PHOTO SHOOT'];
+const INQUIRY_TYPE_OPTIONS = ['DIGITAL MARKETING', 'PRODUCT', 'SERVICE', 'PRODCUT SHOOTING'];
 
 function InquiryForm({ t, url, fieldName, options, legend }) {
   const [sending, setSending] = useState(false);
